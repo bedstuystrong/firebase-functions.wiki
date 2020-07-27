@@ -23,4 +23,4 @@ To run any of the above scripts, assuming you have the appropriate configuration
 $ firebase emulators:exec "node functions/scripts/generate-order-sheet.js --help"
 ```
 
-The firebase emulators will provide the script with the runtime environment it needs to access the data that are important to it.
+The firebase emulators will provide the script with the runtime environment it needs to access the data that are important to it. All of the above scripts have `--help` text that explains their function and role in the process, and on execution they all print the next step you should take after running them. Again, for the overall process, see [BSS + Brooklyn Packers Bulk Purchasing Overview](https://docs.google.com/document/d/10MZ1lXPuRpRP4xFVUtTqSzHoMpksDnGE0klz0K6Gm0o/edit)
