@@ -6,7 +6,7 @@ The following scripts help make this bulk purchasing operation work, you may hav
 
 Each of the scripts has meaningful `--help` text that explains its role in the process. To read that help text, see below.
 
-* [generate-order-sheet.js](./functions/scripts/generate-order-sheet.js)
+* [generate-order-sheet.js](../functions/scripts/generate-order-sheet.js)
 * [email-bulk-delivery-volunteers.js](functions/scripts/email-bulk-delivery-volunteers.js)
 * [check-bulk-order.js](functions/scripts/check-bulk-order.js)
 * [email-bulk-shopping-volunteers.js](functions/scripts/email-bulk-shopping-volunteers.js)
