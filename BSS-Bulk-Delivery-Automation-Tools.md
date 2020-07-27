@@ -6,11 +6,11 @@ The following scripts help make this bulk purchasing operation work, you may hav
 
 Each of the scripts has meaningful `--help` text that explains its role in the process. To read that help text, see below.
 
-* [generate-order-sheet.js](../functions/scripts/generate-order-sheet.js)
-* [email-bulk-delivery-volunteers.js](functions/scripts/email-bulk-delivery-volunteers.js)
-* [check-bulk-order.js](functions/scripts/check-bulk-order.js)
-* [email-bulk-shopping-volunteers.js](functions/scripts/email-bulk-shopping-volunteers.js)
-* [generate-packing-slips.js](functions/scripts/generate-packing-slips.js)
+* [generate-order-sheet.js](https://github.com/bedstuystrong/firebase-functions/blob/master/functions/scripts/generate-order-sheet.js)
+* [email-bulk-delivery-volunteers.js](https://github.com/bedstuystrong/firebase-functions/blob/master/functions/scripts/email-bulk-delivery-volunteers.js)
+* [check-bulk-order.js](https://github.com/bedstuystrong/firebase-functions/blob/master/functions/scripts/check-bulk-order.js)
+* [email-bulk-shopping-volunteers.js](https://github.com/bedstuystrong/firebase-functions/blob/master/functions/scripts/email-bulk-shopping-volunteers.js)
+* [generate-packing-slips.js](https://github.com/bedstuystrong/firebase-functions/blob/master/functions/scripts/generate-packing-slips.js)
 
 In order to run any of the above, you must:
 * Have `npm` and [`firebase-tools`](https://firebase.google.com/docs/cli#windows-npm) installed on your machine
